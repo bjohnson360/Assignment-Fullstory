@@ -1,0 +1,5 @@
+xcodebuild -project ios-shoppe-demo.xcodeproj \
+  -scheme "ios-shoppe-demo" \
+  -configuration Debug \
+  -destination 'platform=iOS Simulator,name=iPhone 17,OS=26.1' \
+  clean build

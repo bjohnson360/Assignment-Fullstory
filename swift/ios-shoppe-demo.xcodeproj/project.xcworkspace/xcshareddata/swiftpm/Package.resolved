@@ -1,0 +1,15 @@
+{
+  "originHash" : "b076e1ba0531c901e913fdc28532341edbb86fd2d0268cda084343fa3bad9696",
+  "pins" : [
+    {
+      "identity" : "fullstory-swift-package-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/fullstorydev/fullstory-swift-package-ios",
+      "state" : {
+        "revision" : "218927a8435b127d066e2fb1f3f57239ef5f8eab",
+        "version" : "1.65.1"
+      }
+    }
+  ],
+  "version" : 3
+}
